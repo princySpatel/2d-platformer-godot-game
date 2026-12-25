@@ -12,6 +12,8 @@ While scoped to a single **Level 1** environment rather than a full commercial r
 
 ---
 
+https://github.com/user-attachments/assets/db7a88ab-cfc8-45c8-9c6f-57d135062b4e
+
 ## Technical Implementation
 
 My primary focus for this build was establishing a clean asset pipeline and writing solid foundational code in **GDScript**:
