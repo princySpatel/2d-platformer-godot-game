@@ -1,0 +1,45 @@
+[gd_scene load_steps=7 format=3 uid="uid://bydlbuq8rqyhh"]
+
+[ext_resource type="Texture2D" uid="uid://dhn4rhoqusv4j" path="res://pic/IMG_0073.png" id="1_bx5tm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cim75"]
+atlas = ExtResource("1_bx5tm")
+region = Rect2(0, 0, 688, 1376)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fto0c"]
+atlas = ExtResource("1_bx5tm")
+region = Rect2(688, 0, 688, 1376)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lrx8y"]
+atlas = ExtResource("1_bx5tm")
+region = Rect2(1376, 0, 688, 1376)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ctqmx"]
+atlas = ExtResource("1_bx5tm")
+region = Rect2(2064, 0, 688, 1376)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gd17l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cim75")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fto0c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lrx8y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ctqmx")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_gd17l")
+autoplay = "default"
+frame = 3
+frame_progress = 0.410117

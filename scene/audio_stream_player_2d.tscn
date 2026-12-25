@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bb3se0ftae0ww"]
+
+[ext_resource type="AudioStream" uid="uid://dwghuer5m4hhi" path="res://pic/puzzle-game-bright-casual-video-game-music-249202.mp3" id="1_5w2k0"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_5w2k0")
+autoplay = true
+bus = &"New Bus"

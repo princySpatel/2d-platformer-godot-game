@@ -1,0 +1,68 @@
+[gd_scene load_steps=10 format=3 uid="uid://cxe8r67s67dcj"]
+
+[ext_resource type="Script" path="res://script/enemy.gd" id="1_1tbm2"]
+[ext_resource type="Texture2D" uid="uid://cvaijva43lpl1" path="res://pic/IMG_0074.png" id="1_gk4gq"]
+[ext_resource type="PackedScene" uid="uid://bn4tu67gqh0r0" path="res://scene/kill.tscn" id="2_m70ne"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b12as"]
+atlas = ExtResource("1_gk4gq")
+region = Rect2(0, 0, 624, 624)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1njxu"]
+atlas = ExtResource("1_gk4gq")
+region = Rect2(624, 0, 624, 624)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_endjk"]
+atlas = ExtResource("1_gk4gq")
+region = Rect2(1248, 0, 624, 624)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_82cxl"]
+atlas = ExtResource("1_gk4gq")
+region = Rect2(1872, 0, 624, 624)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_c71fa"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b12as")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1njxu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_endjk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_82cxl")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k6bu2"]
+size = Vector2(470, 428)
+
+[node name="enemy" type="Node2D"]
+script = ExtResource("1_1tbm2")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_c71fa")
+autoplay = "default"
+frame = 1
+frame_progress = 0.237245
+
+[node name="kill" parent="." instance=ExtResource("2_m70ne")]
+position = Vector2(403, 55)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="kill"]
+position = Vector2(-398, 0)
+shape = SubResource("RectangleShape2D_k6bu2")
+
+[node name="RayCastR" type="RayCast2D" parent="kill"]
+position = Vector2(-402, -49)
+target_position = Vector2(347, 4)
+
+[node name="RayCastL" type="RayCast2D" parent="kill"]
+position = Vector2(-402, -49)
+target_position = Vector2(-415, 3)
